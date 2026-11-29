@@ -1,0 +1,2 @@
+# GeoDrawt
+Локальное приложение GeoDrawt
